@@ -1,0 +1,7 @@
+figures/*
+__pycache__/
+saved_models/*
+code.zip
+.DS_Store
+.ipynb_checkpoints/
+debugging.ipynb
